@@ -1,2 +1,14 @@
-<p>Now I can render any React component on any DOM node I want using ReactDOM.render</p>
+import React from "react";
+import Navbar from "./Navbar";
+import CartContainer from "./Cartcontainer";
 
+function App() {
+  return (
+    <main id="main">
+      <Navbar />
+      <CartContainer />
+    </main>
+  );
+}
+
+export default App;
